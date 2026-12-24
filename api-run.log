@@ -1,0 +1,12 @@
+E:\Bachelotr's project\ContentBasedImageRetrieval-main\ContentBasedImageRetrieval-main\backend\src\resnet.py:124: RuntimeWarning: line buffering (buffering=1) isn't supported in binary mode, the default buffer size will be used
+  samples = cPickle.load(open(os.path.join(cache_dir, sample_cache), "rb", True))
+E:\Bachelotr's project\ContentBasedImageRetrieval-main\ContentBasedImageRetrieval-main\backend\src\HOG.py:132: RuntimeWarning: line buffering (buffering=1) isn't supported in binary mode, the default buffer size will be used
+  samples = cPickle.load(open(os.path.join(cache_dir, sample_cache), "rb", True))
+E:\Bachelotr's project\ContentBasedImageRetrieval-main\ContentBasedImageRetrieval-main\backend\src\color.py:136: RuntimeWarning: line buffering (buffering=1) isn't supported in binary mode, the default buffer size will be used
+  samples = cPickle.load(open(os.path.join(cache_dir, sample_cache), "rb", True))
+E:\Bachelotr's project\ContentBasedImageRetrieval-main\ContentBasedImageRetrieval-main\backend\src\edge.py:167: RuntimeWarning: line buffering (buffering=1) isn't supported in binary mode, the default buffer size will be used
+  samples = cPickle.load(open(os.path.join(cache_dir, sample_cache), "rb", True))
+INFO:     Started server process [432]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
