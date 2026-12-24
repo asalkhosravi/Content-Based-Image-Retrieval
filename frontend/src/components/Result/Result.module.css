@@ -1,0 +1,35 @@
+.container{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0 200px;
+}
+.imageBox{
+    width: calc(20% - 20px);
+    aspect-ratio: 1;
+    background-color: #c0b9c0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    position: relative;
+    border-radius: 12px;
+
+}
+.detail{
+    position: absolute;
+    width: 110%;
+    height: 110%;
+    background-color: rgba(0, 0, 0, 0.65);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    color: #c0b9c0;
+    display: flex;
+    padding: 20px;
+    opacity: 0;
+    transition: all .3s;
+}
+.imageBox:hover .detail{
+    opacity: 1;
+}

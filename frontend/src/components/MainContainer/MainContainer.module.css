@@ -1,0 +1,53 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    padding-top: 120px;
+    gap: 80px;
+
+}
+.grid{
+    background-image: linear-gradient(to right, #0f0f10 1px, transparent 1px),
+    linear-gradient(to bottom, #0f0f10 1px, transparent 1px);
+    background-size: 1rem 1rem;
+    background-position: center center;
+    position: absolute;
+    z-index: -1 !important;
+    filter: blur(.7px);
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+.title{
+    color: #c0b9c0;
+    top: 30px;
+    left: 30px;
+    text-transform: uppercase;
+    position: absolute;
+}
+.title h1{
+    font-size: 30px;
+}
+.detail{
+    margin-top: 20px;
+    font-size: .9rem;
+}
+
+.imagePreview {
+    margin-top: 10px;
+    width: 200px;
+    height: 200px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #3d3a4f;
+}
+
+.imagePreview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
